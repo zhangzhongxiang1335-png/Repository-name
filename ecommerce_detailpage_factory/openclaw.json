@@ -1,0 +1,59 @@
+{
+  "name": "ecommerce_detailpage_factory",
+  "version": "1.0.0",
+  "description": "Creates a conversion-oriented e-commerce detail page workflow from a single uploaded product image for Taobao, Tmall, JD, Xiaohongshu, Amazon A+, and eMAG.",
+  "author": "OpenClaw Skill Factory",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "inputs": [
+    {
+      "name": "product_image",
+      "type": "image",
+      "required": true,
+      "description": "Single uploaded product image to analyze and expand into a complete detail page workflow."
+    },
+    {
+      "name": "platform",
+      "type": "enum",
+      "required": false,
+      "values": ["taobao", "tmall", "jd", "xiaohongshu", "amazon_a_plus", "emag", "auto"],
+      "default": "auto"
+    },
+    {
+      "name": "category_template",
+      "type": "enum",
+      "required": false,
+      "values": ["jewelry", "fashion", "beauty", "baby_products", "home_products", "auto"],
+      "default": "auto"
+    },
+    {
+      "name": "language",
+      "type": "enum",
+      "required": false,
+      "values": ["zh-CN", "en-US", "ro-RO", "bilingual"],
+      "default": "zh-CN"
+    }
+  ],
+  "outputs": ["json", "markdown"],
+  "references": [
+    "references/image_analysis_workflow.md",
+    "references/platform_optimization.md",
+    "references/prompt_engineering_best_practices.md",
+    "references/structured_output_schema.md"
+  ],
+  "templates": [
+    "templates/jewelry.md",
+    "templates/fashion.md",
+    "templates/beauty.md",
+    "templates/baby_products.md",
+    "templates/home_products.md"
+  ],
+  "capabilities": [
+    "image_analysis",
+    "conversion_copywriting",
+    "detail_page_architecture",
+    "commercial_photo_prompting",
+    "platform_localization",
+    "structured_export"
+  ]
+}
