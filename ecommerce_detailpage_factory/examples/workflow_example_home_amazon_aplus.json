@@ -1,0 +1,131 @@
+{
+  "skill": "ecommerce_detailpage_factory",
+  "version": "1.0.0",
+  "input_summary": {
+    "platform_requested": "amazon_a_plus",
+    "platform_selected": "amazon_a_plus",
+    "secondary_platform": "emag",
+    "category_template": "home_products",
+    "language": "en-US"
+  },
+  "image_analysis": {
+    "observed_facts": [
+      "A compact matte white countertop organizer is visible.",
+      "The product has rounded corners and multiple compartments.",
+      "No dimensions, brand name, or material label are visible."
+    ],
+    "inferred_facts": [
+      {
+        "fact": "Likely home storage or bathroom/kitchen organization product.",
+        "confidence": 0.86
+      },
+      {
+        "fact": "The surface appears to be plastic or coated metal.",
+        "confidence": 0.58
+      }
+    ],
+    "category": {
+      "value": "home_products",
+      "confidence": 0.86
+    },
+    "materials": {
+      "observed": ["matte white smooth surface"],
+      "inferred": ["plastic or coated metal"],
+      "unknown": ["exact material", "load capacity", "water resistance"]
+    },
+    "style": {
+      "value": "minimalist practical home organization",
+      "confidence": 0.82
+    },
+    "target_audience": {
+      "value": "homeowners, renters, and office users seeking cleaner countertops",
+      "confidence": 0.78
+    },
+    "platform_fit_scores": {
+      "taobao": 0.62,
+      "tmall": 0.68,
+      "jd": 0.78,
+      "xiaohongshu": 0.64,
+      "amazon_a_plus": 0.9,
+      "emag": 0.84
+    },
+    "analysis_limitations": ["Dimensions and material cannot be confirmed from the image."],
+    "missing_inputs": ["dimensions", "material", "package contents", "care instructions"]
+  },
+  "copywriting": {
+    "title": "Compact Countertop Organizer for Bathroom, Kitchen, or Desk Storage",
+    "subtitle": "A clean, space-saving way to keep daily essentials visible and easy to reach.",
+    "selling_points": [
+      "Multiple compartments help separate everyday items.",
+      "Rounded minimalist shape blends with modern home interiors.",
+      "Compact footprint supports counters, shelves, vanities, and desks.",
+      "Open-top design keeps essentials easy to access."
+    ],
+    "emotional_hooks": [
+      "Make busy surfaces feel calm again.",
+      "Give every daily essential a simple place to return to."
+    ],
+    "pain_points": ["cluttered counters", "small items getting lost", "messy morning routines"],
+    "objections_and_rebuttals": [
+      {
+        "objection": "Will it fit my counter?",
+        "rebuttal": "Add exact dimensions and a scale image beside common bathroom items."
+      }
+    ]
+  },
+  "detail_page": {
+    "modules": [
+      {
+        "name": "hero_banner",
+        "goal": "Show the product as a clean organization upgrade.",
+        "headline": "Make Everyday Essentials Easy to Find",
+        "subheadline": "A compact organizer for counters, vanities, shelves, and desks.",
+        "body_copy": "Keep frequently used items visible, separated, and ready for the next routine.",
+        "visual_composition": "Organizer on a neutral bathroom vanity with toothbrush cup, skincare bottle, and folded towel nearby.",
+        "image_prompt_intent": "Clean lifestyle hero with product clearly centered and copy space on the right.",
+        "trust_or_proof_cue": "Use supplied dimensions once available.",
+        "cta_or_transition": "See how it fits into daily spaces."
+      }
+    ]
+  },
+  "ai_image_prompts": {
+    "nano_banana_pro": {
+      "main_image": [
+        {
+          "prompt": "Matte white compact countertop organizer with rounded corners and multiple compartments, photographed for an Amazon A+ hero module. Composition: three-quarter front angle on a warm light-gray bathroom vanity, product centered with clean negative space for headline. Set design: folded beige towel, amber pump bottle, small ceramic tray, uncluttered modern apartment bathroom. Lighting: large diffused window light from left, soft fill card on right, natural contact shadows. Camera: full-frame commercial camera, 70mm lens, f/5.6. Material realism: smooth matte surface, crisp rounded edges, believable scale beside daily bathroom items. Commercial finish: clean retouching, neutral color grade, no exaggerated shine. Avoid: fake logo, impossible compartments, warped edges, clutter, harsh AI glow. Aspect ratio: 16:9."
+        }
+      ],
+      "model": [],
+      "scene": [],
+      "detail_shot": []
+    },
+    "midjourney": {
+      "main_image": [],
+      "model": [],
+      "scene": [],
+      "detail_shot": []
+    },
+    "flux": {
+      "main_image": [],
+      "model": [],
+      "scene": [],
+      "detail_shot": []
+    },
+    "veo": {
+      "main_video": [
+        {
+          "prompt": "Create a 6-second Amazon A+ product video. Scene: matte white countertop organizer on a clean bathroom vanity with daily essentials. Camera movement: slow slider move from left to right, ending in a stable hero frame with negative space. Action: an adult hand places a small skincare tube into one compartment and a comb into another. Lighting continuity: soft morning window light, consistent shadows. Product rules: keep organizer shape, color, compartment count, and scale consistent with the reference image. End frame: centered product, tidy countertop, clean copy space. Avoid: warped compartments, extra fingers, changing product size, fake labels."
+        }
+      ],
+      "lifestyle_video": [],
+      "detail_video": []
+    }
+  },
+  "compliance": {
+    "claim_guardrails": ["Do not claim waterproof, BPA-free, or load capacity without evidence."],
+    "compliance_risks": [],
+    "platform_fit_warning": null
+  },
+  "reshoot_recommendations": ["Capture exact scale beside common items.", "Photograph compartment depth from a top-down angle."],
+  "markdown_export": "# Ecommerce Detail Page Workflow\n\nSee JSON modules for structured content."
+}
